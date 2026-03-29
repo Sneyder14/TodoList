@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+  /*  Colores */
+  --color-primary: #c799ff;
+  --color-primary-container: #bc87fe;
+  --color-secondary: #4af8e3;
+  --color-tertiary: #ff94a4;
+
+  --color-surface: #0e0e0e;
+  --color-surface-container-low: #131313;
+  --color-surface-container: #1a1a1a;
+  --color-surface-container-high: #20201f;
+  --color-surface-container-highest: #2a2a29;
+  --color-surface-container-lowest: #000000;
+
+  --color-on-surface: #ffffff;
+  --color-on-surface-variant: #adaaaa;
+  --color-outline-variant: #484847;
+
+  /*  Tipografía */
+  --font-display: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --text-display-lg: 3.5rem;
+  --tracking-display-lg: -0.02em;
+  --leading-display-lg: 1.1;
+
+  --text-headline-lg: 2rem;
+  --tracking-headline-lg: -0.02em;
+  --leading-headline-lg: 1.2;
+
+  --text-title-md: 1.25rem;
+  --leading-title-md: 1.4;
+
+  --text-body-md: 1rem;
+  --leading-body-md: 1.5;
+
+  --text-label-md: 0.75rem;
+  --tracking-label-md: 0.05em;
+  --leading-label-md: 1.2;
+
+  /*  Espaciados */
+  --spacing-2: 0.5rem;
+  /* separación entre ítems */
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-8: 2rem;
+
+  /*  Bordes */
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /*  Sombras y efectos */
+  --shadow-ambient: 0 0 32px rgba(199, 153, 255, 0.08);
+  /* glow neon */
+  --blur-glass: 20px;
+
+  /*  Gradientes */
+  --bg-gradient-primary: linear-gradient(45deg, #c799ff, #bc87fe);
+
+  /*  Ghost Border */
+  --opacity-ghost: 0.15;
+}
